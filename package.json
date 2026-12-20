@@ -1,0 +1,45 @@
+{
+  "name": "vramcheck",
+  "version": "1.0.0",
+  "description": "One command checks your GPU, VRAM & RAM and tells you which local AI models (Chat, Coding, Reasoning, Vision, Image, Audio & Music) actually fit — with exact KV-cache math, quantization, estimated tok/s, and an interactive web calculator.",
+  "type": "module",
+  "bin": {
+    "vramcheck": "./bin/vramcheck.js"
+  },
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./catalog": "./src/catalog.js",
+    "./calculator": "./src/calculator.js",
+    "./hardware": "./src/hardware.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "build:site": "node scripts/build-site.js"
+  },
+  "keywords": [
+    "local-ai",
+    "ollama",
+    "llama-cpp",
+    "mlx",
+    "vram",
+    "gpu",
+    "llm",
+    "quantization",
+    "kv-cache",
+    "apple-silicon",
+    "nvidia",
+    "cli",
+    "zero-dependencies"
+  ],
+  "author": "cltstl543",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cltstl543/vramcheck.git"
+  },
+  "homepage": "https://cltstl543.github.io/vramcheck/"
+}
